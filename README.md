@@ -2,7 +2,7 @@
 
 A full-stack web application for conducting online examinations with user authentication, exam management, and real-time scoring.
 
-## 🚀 Features
+##  Features
 
 - **User Authentication**: Secure registration and login system with JWT tokens
 - **Exam Management**: Dynamic exam creation and management
@@ -10,7 +10,7 @@ A full-stack web application for conducting online examinations with user authen
 - **Responsive Design**: Mobile-friendly interface
 - **Progress Tracking**: Track exam completion and scores
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - **React 18** with Vite
@@ -26,14 +26,14 @@ A full-stack web application for conducting online examinations with user authen
 - **Bcrypt** for password hashing
 - **CORS** enabled
 
-## 📋 Prerequisites
+##  Prerequisites
 
 Before you begin, ensure you have the following installed:
 - **Node.js** (v16 or higher)
 - **npm** or **yarn**
 - **MongoDB** (local installation or MongoDB Atlas account)
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Clone the Repository
 ```bash
@@ -100,7 +100,7 @@ npm run dev
 ```
 The frontend will start on `http://localhost:5173`
 
-## � Project Structure
+##  Project Structure
 
 ```
 leadmasters-assessment/
@@ -126,7 +126,7 @@ leadmasters-assessment/
 └── README.md
 ```
 
-## 🔧 Available Scripts
+##  Available Scripts
 
 ### Backend Scripts
 - `npm start` - Start production server
@@ -139,20 +139,20 @@ leadmasters-assessment/
 - `npm run preview` - Preview production build
 - `npm run lint` - Run ESLint
 
-## 🔐 Default Test Users
+##  Default Test Users
 After running the seeder, you can use these test accounts:
 
 **Test User:**
 - Email: test@example.com
 - Password: password123
-## 🧪 Testing the Application
+##  Testing the Application
 
 1. **Start both servers** (backend on port 5000, frontend on port 5173)
 2. **Register a new account** or use test credentials
 3. **Take an exam** - Available exams will be displayed on the homepage
 4. **View results** - Get instant feedback after completing an exam
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -182,7 +182,7 @@ lsof -ti:5173 | xargs kill -9
 - Make sure `.env` file exists in the backend directory
 - Restart the backend server after adding environment variables
 
-## 🚀 Production Deployment
+##  Production Deployment
 
 ### Backend Deployment
 1. Set `NODE_ENV=production`
@@ -194,7 +194,7 @@ lsof -ti:5173 | xargs kill -9
 1. Build the frontend: `npm run build`
 2. Deploy the `dist` folder to services like Netlify, Vercel, or GitHub Pages
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
@@ -202,10 +202,10 @@ lsof -ti:5173 | xargs kill -9
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 📞 Support
+##  Support
 
 For support, email srivishnu6648@gmail.com or create an issue in the repository.
